@@ -1,3 +1,8 @@
+# https://doc.rust-lang.org/cargo/reference/config.html
+
 [profile.profiling]
 inherits = "release"
 debug = true
+
+[registry]
+global-min-publish-age = "3 days"

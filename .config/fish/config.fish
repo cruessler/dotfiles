@@ -3,6 +3,8 @@ fish_vi_key_bindings
 
 # http://fishshell.com/docs/current/cmds/abbr.html
 if status --is-interactive
+  abbr --add --global cc git commit
+  abbr --add --global ca git commit --amend
   abbr --add --global d git diff
   abbr --add --global g git
   abbr --add --global o xdg-open

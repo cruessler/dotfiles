@@ -51,6 +51,7 @@ in
 
     pkgs.khal
     pkgs.khard
+    pkgs.offlineimap
     pkgs.vdirsyncer
 
     pkgs.zellij
